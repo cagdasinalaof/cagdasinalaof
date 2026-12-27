@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="204" viewBox="0 0 1200 204" role="img" aria-labelledby="title desc">
+  <title id="title">Conceptual research path from evidence to review</title>
+  <desc id="desc">Four proposed research stages: evidence, assessment, independent reference and review. This conceptual design does not implement an automated decision or claim experimental validation.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101C2B"/>
+      <stop offset="1" stop-color="#152A40"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto">
+      <path d="M0 0L6 3 0 6" fill="none" stroke="#F0AA8A" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="1198" height="202" rx="13" fill="url(#panel)" stroke="#65819A" stroke-opacity=".65"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="24" y="29" fill="#F6C1AC" font-size="15" font-weight="600" letter-spacing="1.8">CONCEPTUAL RESEARCH PATH</text>
+    <g transform="translate(20 48)">
+      <rect width="266" height="104" rx="8" fill="#1A3047" stroke="#6A879F"/>
+      <text x="17" y="27" fill="#F0AA8A" font-size="15" font-weight="700" letter-spacing="1">01 / EVIDENCE</text>
+      <text x="17" y="58" fill="#F8FAFC" font-size="22" font-weight="700">Fictional records</text>
+      <text x="17" y="82" fill="#C9DCEB" font-size="17">Clearly defined inputs</text>
+    </g>
+    <path d="M290 100H312" stroke="#F0AA8A" stroke-width="2" marker-end="url(#arrow)"/>
+    <g transform="translate(316 48)">
+      <rect width="266" height="104" rx="8" fill="#1A3047" stroke="#6A879F"/>
+      <text x="17" y="27" fill="#F0AA8A" font-size="15" font-weight="700" letter-spacing="1">02 / ASSESSMENT</text>
+      <text x="17" y="58" fill="#F8FAFC" font-size="22" font-weight="700">Model outputs</text>
+      <text x="17" y="82" fill="#C9DCEB" font-size="17">Agreement and error</text>
+    </g>
+    <path d="M586 100H608" stroke="#F0AA8A" stroke-width="2" marker-end="url(#arrow)"/>
+    <g transform="translate(612 48)">
+      <rect width="266" height="104" rx="8" fill="#1A3047" stroke="#6A879F"/>
+      <text x="17" y="27" fill="#F0AA8A" font-size="15" font-weight="700" letter-spacing="1">03 / REFERENCE</text>
+      <text x="17" y="58" fill="#F8FAFC" font-size="22" font-weight="700">Independent check</text>
+      <text x="17" y="82" fill="#C9DCEB" font-size="17">Reproducible labels</text>
+    </g>
+    <path d="M882 100H904" stroke="#F0AA8A" stroke-width="2" marker-end="url(#arrow)"/>
+    <g transform="translate(908 48)">
+      <rect width="272" height="104" rx="8" fill="#27354A" stroke="#F0AA8A" stroke-width="1.8"/>
+      <text x="17" y="27" fill="#F0AA8A" font-size="15" font-weight="700" letter-spacing="1">04 / REVIEW</text>
+      <text x="17" y="58" fill="#F8FAFC" font-size="22" font-weight="700">Evaluate reliability</text>
+      <text x="17" y="82" fill="#C9DCEB" font-size="17">Retain uncertainty</text>
+    </g>
+    <text x="24" y="183" fill="#A9C0D3" font-size="15">A research design, not a validated benchmark or automated decision engine.</text>
+  </g>
+</svg>
