@@ -89,7 +89,7 @@ An offline, standard-library-only utility for bounded, redacted local source-ind
 
 [**Source repository**](https://github.com/cagdasinalaof/defensive-source-audit) · [**v0.4.0 release**](https://github.com/cagdasinalaof/defensive-source-audit/releases/tag/v0.4.0)
 
-82 local regression tests passed. [**Linux CI evidence**](https://github.com/cagdasinalaof/defensive-source-audit/actions/runs/52106992563). macOS verification remains pending.
+82 regression tests passed on Linux (Python 3.11, 3.12, 3.13) and [**macOS 15 ARM64 (Python 3.13)**](https://github.com/cagdasinalaof/defensive-source-audit/actions/runs/52106992563/job/161120963328). [**Four successful CI jobs**](https://github.com/cagdasinalaof/defensive-source-audit/actions/runs/52106992563). Intel macOS and Windows remain untested.
 
 </td>
 </tr>
