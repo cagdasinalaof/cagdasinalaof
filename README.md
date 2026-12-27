@@ -134,21 +134,21 @@ I distinguish **observed evidence**, **working prototypes** and **proposed resea
 <strong>İstihbarat Teorisi 2026</strong><br/>
 Turkish edition<br/>
 ISBN 9798240930553<br/>
-<a href="https://www.kobo.com/tr/tr/ebook/stihbarat-teorisi-2026">Kobo</a> · <a href="https://books.apple.com/us/book/i-stihbarat-teorisi-2026/id6778183090">Apple Books</a>
+<a href="https://www.kobo.com/tr/tr/ebook/stihbarat-teorisi-2026">Kobo</a> · <a href="https://books.apple.com/us/book/i-stihbarat-teorisi-2026/id6778183090">Apple Books</a> · <a href="https://play.google.com/store/books/details?id=xbXjEQAAQBAJ">Google Play Books</a>
 </td>
 <td valign="top" align="center" width="33%">
 <a href="https://www.kobo.com/ca/en/ebook/intelligence-theory-2026"><img src="https://cdn.kobo.com/book-images/6fb91cb6-365a-40a2-8f26-402dba8a3175/353/569/90/False/intelligence-theory-2026.jpg" width="160" alt="Intelligence Theory 2026 book cover" /></a><br/>
 <strong>Intelligence Theory 2026</strong><br/>
 English edition<br/>
 ISBN 9798256121396<br/>
-<a href="https://www.kobo.com/ca/en/ebook/intelligence-theory-2026">Kobo</a> · <a href="https://www.booktopia.com.au/intelligence-theory-2026-cagdas-inal/ebook/9798256121396.html">Booktopia</a> · <a href="https://books.apple.com/us/book/intelligence-theory-2026/id6786909818">Apple Books</a>
+<a href="https://www.kobo.com/ca/en/ebook/intelligence-theory-2026">Kobo</a> · <a href="https://www.booktopia.com.au/intelligence-theory-2026-cagdas-inal/ebook/9798256121396.html">Booktopia</a> · <a href="https://books.apple.com/us/book/intelligence-theory-2026/id6786909818">Apple Books</a> · <a href="https://play.google.com/store/books/details?id=rXbwEQAAQBAJ">Google Play Books</a> · <a href="https://www.amazon.com/dp/B0H7FN6PNY">Amazon Kindle</a>
 </td>
 <td valign="top" align="center" width="33%">
 <a href="https://www.kobo.com/mx/es/ebook/teoria-de-la-inteligencia-2026-es"><img src="https://cdn.kobo.com/book-images/c3911ab4-27f4-4c07-ad57-b3b8c120a0d1/353/569/90/False/teoria-de-la-inteligencia-2026-es.jpg" width="160" alt="Teoría de la Inteligencia 2026 book cover" /></a><br/>
 <strong>Teoría de la Inteligencia 2026</strong><br/>
 Spanish edition<br/>
 ISBN 9798349455094<br/>
-<a href="https://www.kobo.com/mx/es/ebook/teoria-de-la-inteligencia-2026-es">Kobo</a>
+<a href="https://www.kobo.com/mx/es/ebook/teoria-de-la-inteligencia-2026-es">Kobo</a> · <a href="https://books.apple.com/us/book/teor%C3%ADa-de-la-inteligencia-2026/id6787715770">Apple Books</a> · <a href="https://play.google.com/store/books/details?id=7J_xEQAAQBAJ">Google Play Books</a> · <a href="https://www.amazon.com/dp/B0H7T6D4MN">Amazon Kindle</a>
 </td>
 </tr>
 </table>
@@ -182,7 +182,20 @@ Working papers are identified as such; their availability is not a claim of jour
 <td valign="top">
 <strong>BİLGİİZİ Podcast</strong><br/>
 A discussion of AI visibility, knowledge graphs, digital identity and how AI systems understand organisations and their public information.<br/><br/>
-<a href="https://rss.com/podcasts/bilgiizi-podcast/">RSS.com</a> · <a href="https://podcasts.apple.com/us/podcast/bi-lgi-i-zi-podcast/id6814658081">Apple Podcasts</a> · <a href="https://music.amazon.com/podcasts/e1adea6f-c081-41b6-b508-76779ca0ecfd/bi%CC%87lgi%CC%87i%CC%87zi%CC%87-podcast">Amazon Music</a> · <a href="https://www.truefans.fm/bilgiizi-podcast">TrueFans</a>
+<a href="https://rss.com/podcasts/bilgiizi-podcast/">RSS.com</a> · <a href="https://podcasts.apple.com/us/podcast/bi-lgi-i-zi-podcast/id6814658081">Apple Podcasts</a> · <a href="https://music.amazon.com/podcasts/e1adea6f-c081-41b6-b508-76779ca0ecfd/bi%CC%87lgi%CC%87i%CC%87zi%CC%87-podcast">Amazon Music</a> · <a href="https://www.truefans.fm/bilgiizi-podcast">TrueFans</a> · <a href="https://open.spotify.com/show/5NvNcKoGpro8ybtvWDSGDx">Spotify</a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="24%" valign="top">
+<a href="https://open.spotify.com/show/2mSbhxNZcpAr65nvYAgAFP"><img src="https://m.media-amazon.com/images/S/dmp-catalog-images-prod/images/da00e258-5bc5-4b4d-824e-fb96a29987f3/da00e258-5bc5-4b4d-824e-fb96a29987f3-1533231575._SX576_SY576_BL0_QL100_.jpg" width="170" alt="Ekinseyir Podcast official show cover" /></a>
+</td>
+<td valign="top">
+<strong>Ekinseyir Podcast | Tarladan Geleceğe</strong><br/>
+Agricultural technology, product traceability, contract farming and the future of food supply chains.<br/><br/>
+<a href="https://www.ekinseyir.com.tr/">Official website</a> · <a href="https://open.spotify.com/show/2mSbhxNZcpAr65nvYAgAFP">Spotify</a> · <a href="https://music.amazon.com.au/podcasts/da00e258-5bc5-4b4d-824e-fb96a29987f3/ekinseyir-podcast-tarladan-gelece%C4%9Fe">Amazon Music</a>
 </td>
 </tr>
 </table>
