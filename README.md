@@ -99,9 +99,45 @@ My focus is complex problems for which established approaches are insufficient: 
 
 ### Cross-sector software projects
 
-- [**ChronoLife**](https://chronolife.com.tr/) — health and lifestyle software development.
-- **Eventica** — event and festival management software projects.
-- [**Ekinseyir**](https://www.ekinseyir.com.tr/) — agricultural procurement and supply-chain platform prototype.
+<table>
+<tr>
+<td width="24%" valign="middle" align="center">
+<a href="https://chronolife.com.tr/"><img src="project-chronolife-card.svg" width="170" alt="ChronoLife official brand logo" /></a>
+</td>
+<td valign="middle">
+<strong>ChronoLife</strong><br/>
+Health and lifestyle software in development, combining personal organisation, activity tracking and coordinated wellbeing workflows.<br/><br/>
+<a href="https://chronolife.com.tr/">Official website</a> · <a href="https://chronolife.com.tr/demo/">Public sample-data demo</a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="24%" valign="middle" align="center">
+<a href="https://kpopworld.blog/eventica-events/en/"><img src="project-eventica-card.svg" width="170" alt="Eventica official brand logo" /></a>
+</td>
+<td valign="middle">
+<strong>Eventica®</strong><br/>
+Event and festival management software projects, with digital coordination of cultural programmes, partnerships and event operations. Software development is ongoing.<br/><br/>
+<a href="https://kpopworld.blog/eventica-events/en/">Project portfolio &amp; partnerships</a> · <a href="https://www.linkedin.com/company/eventicatr">LinkedIn</a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="24%" valign="middle" align="center">
+<a href="https://www.ekinseyir.com.tr/"><img src="project-ekinseyir-card.svg" width="170" alt="Ekinseyir official brand logo" /></a>
+</td>
+<td valign="middle">
+<strong>Ekinseyir</strong><br/>
+Agricultural procurement and supply-chain platform prototype, exploring contract farming, product traceability and coordination from growers to buyers.<br/><br/>
+<a href="https://www.ekinseyir.com.tr/">Official website</a> · <a href="#ekinseyir-podcast">Ekinseyir Podcast</a>
+</td>
+</tr>
+</table>
+
 
 ## 04 · Technical approach & areas of practice
 
@@ -195,7 +231,7 @@ A discussion of AI visibility, knowledge graphs, digital identity and how AI sys
 <a href="https://open.spotify.com/show/2mSbhxNZcpAr65nvYAgAFP"><img src="https://m.media-amazon.com/images/S/dmp-catalog-images-prod/images/da00e258-5bc5-4b4d-824e-fb96a29987f3/da00e258-5bc5-4b4d-824e-fb96a29987f3-1533231575._SX576_SY576_BL0_QL100_.jpg" width="170" alt="Ekinseyir Podcast official show cover" /></a>
 </td>
 <td valign="top">
-<strong>Ekinseyir Podcast | Tarladan Geleceğe</strong><br/>
+<a name="ekinseyir-podcast"></a><strong>Ekinseyir Podcast | Tarladan Geleceğe</strong><br/>
 Agricultural technology, product traceability, contract farming and the future of food supply chains.<br/><br/>
 <a href="https://www.ekinseyir.com.tr/">Official website</a> · <a href="https://open.spotify.com/show/2mSbhxNZcpAr65nvYAgAFP">Spotify</a> · <a href="https://music.amazon.com.au/podcasts/da00e258-5bc5-4b4d-824e-fb96a29987f3/ekinseyir-podcast-tarladan-gelece%C4%9Fe">Amazon Music</a>
 </td>
