@@ -94,6 +94,7 @@ An offline, standard-library-only utility for bounded, redacted local source-ind
 </td>
 </tr>
 </table>
+
 ## 03 · Professional background
 
 My work connects software engineering, cybersecurity, communications infrastructure, artificial intelligence, operational management and international business. I began programming in my early teens with Pascal, followed by Visual Basic and Delphi, progressing to modern full-stack systems, Python, embedded applications and AI-enabled software. That represents approximately 27 years of software development experience, including more than 20 years working with cybersecurity, security protocols and hosting infrastructure.
