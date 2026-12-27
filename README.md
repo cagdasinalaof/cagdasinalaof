@@ -1,7 +1,7 @@
 <!-- Original profile design; all artwork is local SVG and has no external dependencies. -->
 
 <div align="center">
-  <img src="profile-banner.svg" alt="Çağdaş İNAL — Evidence before confidence. Independent research, cybersecurity and software development." width="100%" />
+  <img src="profile-banner.svg?v=gold-globe-20261227" alt="Çağdaş İNAL — Evidence before confidence. Independent research, cybersecurity and software development." width="100%" />
 
   <h3>Independent Researcher · Cybersecurity Specialist · Full-Stack Developer · Author</h3>
 
@@ -115,14 +115,79 @@ My focus is complex problems for which established approaches are insufficient: 
 
 I distinguish **observed evidence**, **working prototypes** and **proposed research**. A successful demonstration is not a validated benchmark, and a model's confidence is not a substitute for independent evidence.
 
-## 05 · Selected research writing
+### Technical expertise
 
-- **[Defensive Hybrid Intelligence](https://ssrn.com/abstract=7089919)** — a conceptual framework for information production under adversarial information conditions. *SSRN working paper, 2026.*
+| Domain | Tools and areas of expertise |
+| --- | --- |
+| Programming and software | Pascal, Visual Basic, Delphi, Python, TypeScript, SQL; full-stack systems and embedded applications |
+| Data and AI | Applied statistics, machine learning, data engineering, analytics, visualisation, AI model evaluation and reproducible experimentation |
+| Infrastructure and security | Fibre-optic telecommunications, hosting, defensive cybersecurity, security protocols, OSINT, risk management |
+| Digital systems and innovation | Robotics, simulation, immersive environments, metaverse, blockchain, financial security and fraud prevention |
+| Product and strategy | Project and product management, international trade, logistics, supply chains, strategic foresight, health and event software |
+
+## 05 · Books
+
+<table>
+<tr>
+<td valign="top" align="center" width="33%">
+<a href="https://www.kobo.com/tr/tr/ebook/stihbarat-teorisi-2026"><img src="https://cdn.kobo.com/book-images/3de41170-2f9a-4596-b00a-89f2f1a91b4d/353/569/90/False/stihbarat-teorisi-2026.jpg" width="160" alt="İstihbarat Teorisi 2026 book cover" /></a><br/>
+<strong>İstihbarat Teorisi 2026</strong><br/>
+Turkish edition<br/>
+ISBN 9798240930553<br/>
+<a href="https://www.kobo.com/tr/tr/ebook/stihbarat-teorisi-2026">Kobo</a> · <a href="https://books.apple.com/us/book/i-stihbarat-teorisi-2026/id6778183090">Apple Books</a>
+</td>
+<td valign="top" align="center" width="33%">
+<a href="https://www.kobo.com/ca/en/ebook/intelligence-theory-2026"><img src="https://cdn.kobo.com/book-images/6fb91cb6-365a-40a2-8f26-402dba8a3175/353/569/90/False/intelligence-theory-2026.jpg" width="160" alt="Intelligence Theory 2026 book cover" /></a><br/>
+<strong>Intelligence Theory 2026</strong><br/>
+English edition<br/>
+ISBN 9798256121396<br/>
+<a href="https://www.kobo.com/ca/en/ebook/intelligence-theory-2026">Kobo</a> · <a href="https://www.booktopia.com.au/intelligence-theory-2026-cagdas-inal/ebook/9798256121396.html">Booktopia</a> · <a href="https://books.apple.com/us/book/intelligence-theory-2026/id6786909818">Apple Books</a>
+</td>
+<td valign="top" align="center" width="33%">
+<a href="https://www.kobo.com/mx/es/ebook/teoria-de-la-inteligencia-2026-es"><img src="https://cdn.kobo.com/book-images/c3911ab4-27f4-4c07-ad57-b3b8c120a0d1/353/569/90/False/teoria-de-la-inteligencia-2026-es.jpg" width="160" alt="Teoría de la Inteligencia 2026 book cover" /></a><br/>
+<strong>Teoría de la Inteligencia 2026</strong><br/>
+Spanish edition<br/>
+ISBN 9798349455094<br/>
+<a href="https://www.kobo.com/mx/es/ebook/teoria-de-la-inteligencia-2026-es">Kobo</a>
+</td>
+</tr>
+</table>
+
+The series explores intelligence theory, evidence validation, uncertainty, AI-assisted analysis and responsible decision-making from an interdisciplinary perspective. The three editions are available through the linked retailers. [Official book website](https://istihbaratteorisi.com.tr/) · [Google Play Books author catalogue](https://play.google.com/store/info/name/%C3%87a%C4%9Fda%C5%9F_%C4%B0NAL?id=11zh1z4bjs)
+
+## 06 · Publications and working papers
+
+- **[Defensive Hybrid Intelligence: An Integrative Theory of Intelligence Production Under Adversarial Information Conditions](https://doi.org/10.2139/ssrn.7089919)** — investigates how independent evidence, information integrity and responsible human–AI collaboration can support more reliable analysis. DOI: 10.2139/ssrn.7089919. *SSRN working paper, 2026.*
+- **[Defending the Well: Cognitive Defence as a Structural Layer of Intelligence Production](https://doi.org/10.2139/ssrn.7200358)** — examines why protecting the integrity of information sources belongs throughout the analytical process, rather than only at its end. DOI: 10.2139/ssrn.7200358. *SSRN working paper, 2026.*
 - **[The Organizational Intelligence Framework for High-Uncertainty Event Management](https://ssrn.com/abstract=7210139)** — a conceptual study of organisational intelligence and decision-making under uncertainty. *SSRN working paper, 2026.*
 
 Working papers are identified as such; their availability is not a claim of journal peer review.
 
-## 06 · Connect
+## 07 · Publishing & digital platforms
+
+| Platform | Focus |
+| --- | --- |
+| [Personal website and articles](https://www.cagdasinal.com.tr/?ci_yazilar=1) | Essays on AI, intelligence, uncertainty and evidence verification |
+| [Intelligence Theory blog](https://cagdasinal-intelligencetheory.blogspot.com/) | Research commentary and book-related writing |
+| [LinkedIn publications](https://www.linkedin.com/posts/%C3%A7a%C4%9Fda%C5%9F-inal-379744106_defensive-hybrid-intelligence-an-integrative-activity-7492455575830781952--Aov) | Research and professional commentary |
+| [1000Kitap](https://1000kitap.com/cagdasinal) | Reading, writing and evidence literacy |
+| [Bookinclub](https://bookinclub.com/cagdasinal) | Books and reading community |
+| [BİLGİİZİ](https://www.bilgiizi.com.tr/) | AI visibility, digital identity, structured data, SEO, GEO and AEO |
+
+<table>
+<tr>
+<td width="24%" valign="top">
+<a href="https://rss.com/podcasts/bilgiizi-podcast/"><img src="https://img.rss.com/bilgiizi-podcast/536/podcast_cover_20260927_003048_fd43988787fd8764b3d01d5ef6d129e4.jpg" width="170" alt="BİLGİİZİ Podcast official cover" /></a>
+</td>
+<td valign="top">
+<strong>BİLGİİZİ Podcast</strong><br/>
+A discussion of AI visibility, knowledge graphs, digital identity and how AI systems understand organisations and their public information.<br/><br/>
+<a href="https://rss.com/podcasts/bilgiizi-podcast/">RSS.com</a> · <a href="https://podcasts.apple.com/us/podcast/bi-lgi-i-zi-podcast/id6814658081">Apple Podcasts</a> · <a href="https://music.amazon.com/podcasts/e1adea6f-c081-41b6-b508-76779ca0ecfd/bi%CC%87lgi%CC%87i%CC%87zi%CC%87-podcast">Amazon Music</a> · <a href="https://www.truefans.fm/bilgiizi-podcast">TrueFans</a>
+</td>
+</tr>
+</table>
+
+## 08 · Connect
 
 I welcome constructive technical feedback, reproducibility reviews and research collaboration. For project-specific feedback, please use the relevant repository's discussion or issue channel where enabled.
 
