@@ -24,7 +24,7 @@ I study how humans and artificial intelligence can share decision authority when
 
 My work brings together independent evidence verification, multi-model evaluation, uncertainty, responsible human–AI collaboration and practical software development. The emphasis is on transparent methods, reproducible experiments and clearly documented limitations.
 
-<img src="research-path.svg" alt="Conceptual research path: evidence, independent assessment, reference check and review. This is a research design, not an automated decision system." width="100%" />
+<img src="research-path-gold.svg" alt="Conceptual research path: evidence, independent assessment, reference check and review. This is a research design, not an automated decision system." width="100%" />
 
 ### Current research programme
 

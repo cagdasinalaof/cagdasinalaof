@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" role="img" aria-labelledby="title desc">
+<title id="title">Conceptual research path from evidence to review</title>
+<desc id="desc">Four proposed research stages: evidence, assessment, independent reference and review. This conceptual design does not implement an automated decision or claim experimental validation.</desc>
+<defs>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1523"/><stop offset="0.55" stop-color="#142338"/><stop offset="1" stop-color="#101927"/></linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2c40"/><stop offset="1" stop-color="#121f30"/></linearGradient>
+  <linearGradient id="gold"><stop offset="0" stop-color="#a88a48"/><stop offset="0.56" stop-color="#d2ad61"/><stop offset="1" stop-color="#b5914e"/></linearGradient>
+  <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6" fill="none" stroke="#d2ad61" stroke-width="1.2"/></marker>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#a5bbcf" stroke-opacity=".035" fill="none"/></pattern>
+  <filter id="soft"><feGaussianBlur stdDeviation="2.2"/></filter>
+  <style>
+    .frame{fill:url(#card);stroke:url(#gold);stroke-width:1.35}
+    .trace{fill:none;stroke:#fff0b5;stroke-width:2.3;stroke-linecap:round;stroke-dasharray:32 694;animation:frameSignal 13s linear infinite;opacity:.8}
+    .signal{fill:none;stroke:#fff1bc;stroke-width:3;stroke-linecap:round;stroke-dasharray:7 29;animation:signal 1.8s linear infinite}
+    .glow{fill:none;stroke:#ddba70;stroke-width:7;stroke-linecap:round;stroke-dasharray:7 29;filter:url(#soft);animation:signal 1.8s linear infinite;opacity:.6}
+    .s2{animation-delay:-.65s}.s3{animation-delay:-1.3s}.f2{animation-delay:-3.25s}.f3{animation-delay:-6.5s}.f4{animation-delay:-9.75s}
+    .node{animation:node 5s ease-in-out infinite}.n2{animation-delay:-1.7s}.n3{animation-delay:-3.4s}
+    @keyframes signal{from{stroke-dashoffset:36}to{stroke-dashoffset:0}}
+    @keyframes frameSignal{from{stroke-dashoffset:726}to{stroke-dashoffset:0}}
+    @keyframes node{0%,100%{opacity:.25}50%{opacity:.8}}
+    @media(prefers-reduced-motion:reduce){.trace,.signal,.glow,.node{animation:none}.trace,.glow{opacity:0}.signal{stroke-dasharray:none;opacity:.65}}
+  </style>
+</defs>
+<rect x="1" y="1" width="1198" height="222" rx="13" fill="url(#panel)" stroke="#8a7041" stroke-opacity=".85"/>
+<rect x="2" y="2" width="1196" height="220" rx="12" fill="url(#grid)"/>
+<g fill="none" stroke="#ad9863" stroke-width=".8" opacity=".22">
+  <path d="M20 36L116 13 216 35 340 11 460 32 612 12 749 34 830 10 974 37 1061 14 1182 34"/>
+  <path d="M21 206L133 181 234 202 355 180 483 205 607 183 731 203 849 179 967 203 1085 182 1181 204"/>
+</g>
+<g fill="#d2ad61" opacity=".7"><circle cx="116" cy="13" r="2" class="node"/><circle cx="340" cy="11" r="2" class="node n2"/><circle cx="612" cy="12" r="2" class="node n3"/><circle cx="830" cy="10" r="2" class="node"/><circle cx="1061" cy="14" r="2" class="node n2"/><circle cx="133" cy="181" r="1.8" class="node n3"/><circle cx="483" cy="205" r="2" class="node"/><circle cx="849" cy="179" r="2" class="node n2"/><circle cx="1085" cy="182" r="2" class="node n3"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="24" y="34" fill="#e3c688" font-size="15" font-weight="600" letter-spacing="1.8">CONCEPTUAL RESEARCH PATH</text>
+  <g transform="translate(20 54)">
+    <rect width="266" height="104" rx="8" class="frame"/><rect x="0" y="0" width="266" height="104" rx="8" pathLength="726" class="trace"/>
+    <text x="17" y="27" fill="#e2bd72" font-size="15" font-weight="700" letter-spacing="1">01 / EVIDENCE</text>
+    <text x="17" y="58" fill="#F8FAFC" font-size="22" font-weight="700">Fictional records</text>
+    <text x="17" y="82" fill="#C9DCEB" font-size="17">Clearly defined inputs</text>
+  </g>
+  <g><path d="M287 106H312" stroke="#d2ad61" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M288 106H311" class="glow"/><path d="M288 106H311" class="signal"/></g>
+  <g transform="translate(316 54)">
+    <rect width="266" height="104" rx="8" class="frame"/><rect width="266" height="104" rx="8" pathLength="726" class="trace f2"/>
+    <text x="17" y="27" fill="#e2bd72" font-size="15" font-weight="700" letter-spacing="1">02 / ASSESSMENT</text>
+    <text x="17" y="58" fill="#F8FAFC" font-size="22" font-weight="700">Model outputs</text>
+    <text x="17" y="82" fill="#C9DCEB" font-size="17">Agreement and error</text>
+  </g>
+  <g><path d="M583 106H608" stroke="#d2ad61" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M584 106H607" class="glow s2"/><path d="M584 106H607" class="signal s2"/></g>
+  <g transform="translate(612 54)">
+    <rect width="266" height="104" rx="8" class="frame"/><rect width="266" height="104" rx="8" pathLength="726" class="trace f3"/>
+    <text x="17" y="27" fill="#e2bd72" font-size="15" font-weight="700" letter-spacing="1">03 / REFERENCE</text>
+    <text x="17" y="58" fill="#F8FAFC" font-size="22" font-weight="700">Independent check</text>
+    <text x="17" y="82" fill="#C9DCEB" font-size="17">Reproducible labels</text>
+  </g>
+  <g><path d="M879 106H904" stroke="#d2ad61" stroke-width="1.6" marker-end="url(#arrow)"/><path d="M880 106H903" class="glow s3"/><path d="M880 106H903" class="signal s3"/></g>
+  <g transform="translate(908 54)">
+    <rect width="272" height="104" rx="8" class="frame"/><rect width="272" height="104" rx="8" pathLength="726" class="trace f4"/>
+    <text x="17" y="27" fill="#e2bd72" font-size="15" font-weight="700" letter-spacing="1">04 / REVIEW</text>
+    <text x="17" y="58" fill="#F8FAFC" font-size="22" font-weight="700">Evaluate reliability</text>
+    <text x="17" y="82" fill="#C9DCEB" font-size="17">Retain uncertainty</text>
+  </g>
+  <rect x="17" y="174" width="1166" height="33" rx="5" fill="#0c1522" fill-opacity=".85"/>
+  <text x="24" y="195" fill="#A9C0D3" font-size="15">A research design, not a validated benchmark or automated decision engine.</text>
+</g>
+</svg>
