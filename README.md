@@ -76,22 +76,22 @@ A photographic depth-of-field project covering definitions, calculations and sup
 
 ## 03 · Professional background
 
-My work connects software engineering, cybersecurity, communications infrastructure, artificial intelligence, operational management and international business. I began programming in my early teens with Pascal, followed by Visual Basic and Delphi, progressing to modern full-stack systems, embedded applications and AI-enabled software. That represents approximately 27 years of software development experience, including more than 20 years working with cybersecurity, security protocols and hosting infrastructure.
+My work connects software engineering, cybersecurity, communications infrastructure, artificial intelligence, operational management and international business. I began programming in my early teens with Pascal, followed by Visual Basic and Delphi, progressing to modern full-stack systems, Python, embedded applications and AI-enabled software. That represents approximately 27 years of software development experience, including more than 20 years working with cybersecurity, security protocols and hosting infrastructure.
 
-A substantial part of my career has involved fibre-optic telecommunications and infrastructure development, including work with Invitel on early fibre-optic infrastructure in Türkiye. I have led multidisciplinary projects and advised on technology integration, digital transformation and international business development across Asia, Africa, Latin America, North America and Europe. My experience also spans defence industry, unmanned aviation, maritime and logistics, health technology, smart cities, event management, visual communication and real estate.
+Approximately 20 years of my career have involved fibre-optic networks, telecommunications and infrastructure development, including work with Invitel and contributions to early fibre-optic infrastructure in Türkiye. I have led multidisciplinary projects and advised on technology integration, digital transformation and international business development across Asia, Africa, Latin America, North America and Europe. My experience also spans defence industry, unmanned aviation, maritime, logistics and maritime law, health technology, smart cities, event management, visual communication and real estate. Between 2016 and 2022, I supported projects in the health sector, including health software development.
 
 | Area | Experience and focus |
 | --- | --- |
 | Software engineering and full-stack development | Approximately 27 years; Pascal, Visual Basic and Delphi foundations to modern web, embedded and AI-enabled systems |
 | Cybersecurity, security protocols and hosting | 20+ years; defensive security, secure digital infrastructure, OSINT and risk management |
 | Artificial intelligence and applied data science | 10+ years; AI evaluation, machine learning, statistical analysis, Python, SQL, data visualisation, independent verification |
-| Fibre-optic networks and telecommunications | Infrastructure development, network integration and digital transformation, including work with Invitel in Türkiye |
-| Defence industry and unmanned aviation | Approximately 15 years in the defence industry; 10+ years in unmanned aviation/UAV-sector projects |
+| Fibre-optic networks and telecommunications | Approximately 20 years; infrastructure development, network integration and digital transformation, including work with Invitel in Türkiye |
+| Defence industry and unmanned aviation | Approximately 15 years in the defence industry; 10+ years in unmanned aviation, including UAV and UCAV-sector projects |
 | Simulation development | 15+ years; simulation design, interactive systems and software development |
-| Robotics and immersive technology | Robotics programming and development; 5–6+ years in metaverse and virtual environment development |
-| International business and project consultancy | Approximately 15–20 years; international trade, import/export, supply chains, maritime and logistics, strategic project management |
+| Robotics and immersive technology | Robotics programming and development; 5–6+ years of experience specifically in metaverse and virtual environment development |
+| International business and project consultancy | Approximately 15–20 years; international trade, import/export, supply chains, maritime, logistics and maritime law as professional domains, strategic project management |
 | Financial technologies and digital transformation | Blockchain, financial transaction security, fraud-risk awareness, automation, AI SEO, LLM SEO, GEO, AEO and analytics |
-| Cross-sector product and project management | Health technology, agriculture, smart infrastructure, event solutions, real estate management and valuation, media and digital distribution |
+| Cross-sector product and project management | Health-sector project support and health software (2016-2022), agriculture, smart infrastructure, event solutions, real estate management and valuation, media and digital distribution |
 
 Experience durations are approximate and reflect my career history. The software and research projects presented here are independent and civilian.
 
@@ -123,7 +123,7 @@ I distinguish **observed evidence**, **working prototypes** and **proposed resea
 | Data and AI | Applied statistics, machine learning, data engineering, analytics, visualisation, AI model evaluation and reproducible experimentation |
 | Infrastructure and security | Fibre-optic telecommunications, hosting, defensive cybersecurity, security protocols, OSINT, risk management |
 | Digital systems and innovation | Robotics, simulation, immersive environments, metaverse, blockchain, financial security and fraud prevention |
-| Product and strategy | Project and product management, international trade, logistics, supply chains, strategic foresight, health and event software |
+| Product and strategy | Project and product management, international trade, maritime and logistics, maritime law, supply chains, strategic foresight, health and event software |
 
 ## 05 · Books
 
