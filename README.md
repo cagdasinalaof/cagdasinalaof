@@ -85,11 +85,11 @@ A photographic depth-of-field project covering definitions, calculations and sup
 
 **Early-stage defensive security utility | Python 3.11+ (POSIX)**
 
-An offline, standard-library-only utility for bounded, redacted local source-indicator, Python AST and manifest checks. It complements established security tools; it is neither a penetration-testing tool nor a certification of security.
+An offline, standard-library-only utility for bounded, redacted local source-indicator, Python AST and manifest checks, with report comparison and deterministic evidence packaging. It complements established security tools; it is neither a penetration-testing tool nor a certification of security.
 
-[**Source repository**](https://github.com/cagdasinalaof/defensive-source-audit) · [**v0.2.1 release**](https://github.com/cagdasinalaof/defensive-source-audit/releases/tag/v0.2.1)
+[**Source repository**](https://github.com/cagdasinalaof/defensive-source-audit) · [**v0.4.0 release**](https://github.com/cagdasinalaof/defensive-source-audit/releases/tag/v0.4.0)
 
-[![Offline unit tests](https://github.com/cagdasinalaof/defensive-source-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/cagdasinalaof/defensive-source-audit/actions/workflows/ci.yml)
+82 local regression tests passed. [**Linux CI evidence**](https://github.com/cagdasinalaof/defensive-source-audit/actions/runs/52106992563). macOS verification remains pending.
 
 </td>
 </tr>
