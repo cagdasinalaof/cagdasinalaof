@@ -131,7 +131,7 @@ I distinguish **observed evidence**, **working prototypes** and **proposed resea
 <tr>
 <td valign="top" align="center" width="33%"><a href="https://www.kobo.com/tr/tr/ebook/stihbarat-teorisi-2026"><img src="https://cdn.kobo.com/book-images/3de41170-2f9a-4596-b00a-89f2f1a91b4d/353/569/90/False/stihbarat-teorisi-2026.jpg" width="160" alt="İstihbarat Teorisi 2026 book cover" /></a></td>
 <td valign="top" align="center" width="33%"><a href="https://www.kobo.com/ca/en/ebook/intelligence-theory-2026"><img src="https://cdn.kobo.com/book-images/6fb91cb6-365a-40a2-8f26-402dba8a3175/353/569/90/False/intelligence-theory-2026.jpg" width="160" alt="Intelligence Theory 2026 book cover" /></a></td>
-<td valign="top" align="center" width="33%"><a href="https://www.kobo.com/mx/es/ebook/teoria-de-la-inteligencia-2026-es"><img src="book-cover-es-aligned.png" width="160" alt="Teoría de la Inteligencia 2026 book cover" /></a></td>
+<td valign="top" align="center" width="33%"><a href="https://www.kobo.com/mx/es/ebook/teoria-de-la-inteligencia-2026-es"><img src="book-cover-es-aligned-v2.png" width="160" alt="Teoría de la Inteligencia 2026 book cover" /></a></td>
 </tr>
 <tr>
 <td valign="top" align="center" width="33%"><strong>İstihbarat Teorisi 2026</strong></td>
