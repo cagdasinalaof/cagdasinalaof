@@ -74,6 +74,26 @@ A photographic depth-of-field project covering definitions, calculations and sup
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="38%" valign="middle" align="center">
+<a href="https://github.com/cagdasinalaof/defensive-source-audit"><img src="defensive-source-audit-banner.svg" width="320" alt="Defensive Source Audit: local source review, redacted evidence and repeatable tests" /></a>
+</td>
+<td valign="middle">
+
+### Defensive Source Audit
+
+**Early-stage defensive security utility | Python 3.11+ (POSIX)**
+
+An offline, standard-library-only utility for bounded, redacted local source-indicator, Python AST and manifest checks. It complements established security tools; it is neither a penetration-testing tool nor a certification of security.
+
+[**Source repository**](https://github.com/cagdasinalaof/defensive-source-audit) · [**v0.2.1 release**](https://github.com/cagdasinalaof/defensive-source-audit/releases/tag/v0.2.1)
+
+[![Offline unit tests](https://github.com/cagdasinalaof/defensive-source-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/cagdasinalaof/defensive-source-audit/actions/workflows/ci.yml)
+
+</td>
+</tr>
+</table>
 ## 03 · Professional background
 
 My work connects software engineering, cybersecurity, communications infrastructure, artificial intelligence, operational management and international business. I began programming in my early teens with Pascal, followed by Visual Basic and Delphi, progressing to modern full-stack systems, Python, embedded applications and AI-enabled software. That represents approximately 27 years of software development experience, including more than 20 years working with cybersecurity, security protocols and hosting infrastructure.
