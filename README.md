@@ -1,7 +1,7 @@
 <!-- Original profile design; all artwork is local SVG and has no external dependencies. -->
 
 <div align="center">
-  <img src="profile-banner.svg?v=gold-globe-20261227" alt="Çağdaş İNAL — Evidence before confidence. Independent research, cybersecurity and software development." width="100%" />
+  <img src="profile-globe-gold.svg" alt="Çağdaş İNAL — Evidence before confidence. Independent research, cybersecurity and software development." width="100%" />
 
   <h3>Independent Researcher · Cybersecurity Specialist · Full-Stack Developer · Author</h3>
 
