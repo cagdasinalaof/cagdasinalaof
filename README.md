@@ -76,15 +76,26 @@ A photographic depth-of-field project covering definitions, calculations and sup
 
 ## 03 · Professional background
 
-My professional experience spans cybersecurity, full-stack development, project management and international business. Alongside my independent research, I bring approximately 15 years of experience in the defence industry, over a decade of experience in unmanned aviation projects and the UAV sector, over a decade of experience with AI, and approximately 15–20 years in import/export and project consultancy. My programming journey began with Pascal, followed by Visual Basic and Delphi, and has developed into full-stack software and AI-enabled applications.
+My work connects software engineering, cybersecurity, communications infrastructure, artificial intelligence, operational management and international business. I began programming in my early teens with Pascal, followed by Visual Basic and Delphi, progressing to modern full-stack systems, embedded applications and AI-enabled software. That represents approximately 27 years of software development experience, including more than 20 years working with cybersecurity, security protocols and hosting infrastructure.
 
-- **Cybersecurity:** defensive security, secure digital systems, OSINT and risk awareness.
-- **Software development:** full-stack development, practical applications and digital product prototypes.
-- **Project management and consultancy:** multidisciplinary projects, product development, international trade, supply chains and import/export operations.
-- **Robotics, simulation and immersive systems:** robotics programming and robot development; over 15 years of simulation development experience and approximately 5–6 years of metaverse development.
-- **Professional training:** blockchain technology, financial transaction and transfer security, and fraud prevention.
+A substantial part of my career has involved fibre-optic telecommunications and infrastructure development, including work with Invitel on early fibre-optic infrastructure in Türkiye. I have led multidisciplinary projects and advised on technology integration, digital transformation and international business development across Asia, Africa, Latin America, North America and Europe. My experience also spans defence industry, unmanned aviation, maritime and logistics, health technology, smart cities, event management, visual communication and real estate.
 
-These are areas of professional experience and training; the research projects presented here are independent and civilian.
+| Area | Experience and focus |
+| --- | --- |
+| Software engineering and full-stack development | Approximately 27 years; Pascal, Visual Basic and Delphi foundations to modern web, embedded and AI-enabled systems |
+| Cybersecurity, security protocols and hosting | 20+ years; defensive security, secure digital infrastructure, OSINT and risk management |
+| Artificial intelligence and applied data science | 10+ years; AI evaluation, machine learning, statistical analysis, Python, SQL, data visualisation, independent verification |
+| Fibre-optic networks and telecommunications | Infrastructure development, network integration and digital transformation, including work with Invitel in Türkiye |
+| Defence industry and unmanned aviation | Approximately 15 years in the defence industry; 10+ years in unmanned aviation/UAV-sector projects |
+| Simulation development | 15+ years; simulation design, interactive systems and software development |
+| Robotics and immersive technology | Robotics programming and development; 5–6+ years in metaverse and virtual environment development |
+| International business and project consultancy | Approximately 15–20 years; international trade, import/export, supply chains, maritime and logistics, strategic project management |
+| Financial technologies and digital transformation | Blockchain, financial transaction security, fraud-risk awareness, automation, AI SEO, LLM SEO, GEO, AEO and analytics |
+| Cross-sector product and project management | Health technology, agriculture, smart infrastructure, event solutions, real estate management and valuation, media and digital distribution |
+
+Experience durations are approximate and reflect my career history. The software and research projects presented here are independent and civilian.
+
+My focus is complex problems for which established approaches are insufficient: I develop analytical frameworks by combining engineering, technology, management and strategic thinking. Alongside the Dynamic Decision Authority research programme, my published conceptual work includes Defensive Hybrid Intelligence (DHI), information integrity and strategic foresight. My approach is practical: theory matters when it can be translated into testable, responsible work.
 
 ### Cross-sector software projects
 
@@ -122,3 +133,4 @@ I welcome constructive technical feedback, reproducibility reviews and research 
 <div align="center">
   <sub>Open questions. Independent evidence. Reproducible work.</sub>
 </div>
+
