@@ -1,24 +1,48 @@
-<!-- Original profile design; all artwork is local SVG and has no external dependencies. -->
-
+<!-- Original profile art; local SVGs and verified project evidence. -->
 <div align="center">
-  <img src="profile-globe-gold.svg" alt="Çağdaş İNAL — Evidence before confidence. Independent research, cybersecurity and software development." width="100%" />
+  <img src="profile-globe-gold.svg" alt="Çağdaş İNAL — Evidence before confidence." width="100%" />
 
-  <h3>Independent Researcher · Cybersecurity Specialist · Full-Stack Developer · Author</h3>
+  <h3>Independent AI researcher · Cybersecurity specialist · Full-stack developer</h3>
 
-  <p>
-    <a href="https://orcid.org/0009-0006-2721-8749"><strong>ORCID</strong></a>
-    &nbsp;·&nbsp;
-    <a href="https://www.cagdasinal.com.tr/"><strong>Personal website</strong></a>
-    &nbsp;·&nbsp;
-    <a href="https://huggingface.co/spaces/cagdasinal/bibliographic-verification-demo"><strong>Live research lab</strong></a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/cagdasinalaof?tab=repositories"><strong>Repositories</strong></a>
-  </p>
+  <p><a href="https://orcid.org/0009-0006-2721-8749">ORCID</a> · <a href="https://www.cagdasinal.com.tr/">Personal website</a> · <a href="https://huggingface.co/spaces/cagdasinal/bibliographic-verification-demo">Live research lab</a> · <a href="https://github.com/cagdasinalaof?tab=repositories">Repositories</a></p>
 </div>
 
----
+I am an independent researcher, software developer and author. I build civilian research software and defensive tools that put **independent evidence before model confidence**. My focus is reproducible AI evaluation, reliable software, and clearly documented uncertainty.
 
-## 01 · Research focus
+## Flagship projects
+
+### [Bibliographic Verification Lab](https://github.com/cagdasinalaof/bibliographic-verification-lab)
+**Research prototype · Python / JavaScript** — compares model responses on fictional library catalogue records with deterministic reference labels. It illustrates joint error, review reliability and the limits of agreement; it is not a validated benchmark.
+
+[![Offline CI](https://github.com/cagdasinalaof/bibliographic-verification-lab/actions/workflows/offline-ci.yml/badge.svg?branch=main)](https://github.com/cagdasinalaof/bibliographic-verification-lab/actions/workflows/offline-ci.yml)
+
+[Live lab](https://huggingface.co/spaces/cagdasinal/bibliographic-verification-demo) · [Early beta release](https://github.com/cagdasinalaof/bibliographic-verification-lab/releases/tag/v0.1.0-beta.1) · [Signed source provenance (6ac51fa)](https://github.com/cagdasinalaof/bibliographic-verification-lab/attestations/87509393) · [Independent reviewer invitation](https://github.com/cagdasinalaof/bibliographic-verification-lab/issues/33)
+
+### [Defensive Source Audit](https://github.com/cagdasinalaof/defensive-source-audit)
+**Defensive utility · Python 3.11+ / POSIX** — standard-library-only, bounded local source review, redacted indicators, syntax checks, manifest inventory, report comparison and deterministic evidence packaging. Not a penetration test or security certification.
+
+[![Offline unit tests](https://github.com/cagdasinalaof/defensive-source-audit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cagdasinalaof/defensive-source-audit/actions/workflows/ci.yml)
+
+[v0.4.1 release](https://github.com/cagdasinalaof/defensive-source-audit/releases/tag/v0.4.1) · [Verified four-job release CI](https://github.com/cagdasinalaof/defensive-source-audit/actions/runs/52110571006) · [macOS ARM64 test evidence](https://github.com/cagdasinalaof/defensive-source-audit/actions/runs/52110571006/job/161140002756)
+
+90 regression tests on the documented v0.4.1 platform matrix; Intel macOS and Windows remain untested.
+
+### [Depth of Field](https://github.com/cagdasinalaof/depth-of-field)
+**Photography visualiser · TypeScript** — Turkish adaptation and extensions of [Jack Herrington's MIT-licensed project](https://github.com/jherr/depth-of-field), with original attribution retained. Interactive photographic depth-of-field calculations and bilingual documentation.
+
+[Live Pages demo](https://cagdasinalaof.github.io/depth-of-field/) · [Verified deployment](https://github.com/cagdasinalaof/depth-of-field/actions/runs/52122668043) · [Source and contribution guide](https://github.com/cagdasinalaof/depth-of-field#english-summary-for-contributors) · [Known issues and changes](https://github.com/cagdasinalaof/depth-of-field/blob/main/CHANGES.md)
+
+## Research & publications
+
+<details>
+<summary><strong>Project visual identity</strong></summary>
+
+<img src="defensive-source-audit-banner.svg" alt="Defensive Source Audit: local source review, redacted evidence and repeatable tests." width="72%" />
+
+</details>
+<details>
+<summary><strong>Research programme, independent verification and methodology</strong></summary>
+
 
 I study how humans and artificial intelligence can share decision authority when the available evidence is incomplete, inconsistent or uncertain. I am particularly interested in a deceptively simple question: **what happens when two AI models agree, but both are wrong?**
 
@@ -41,84 +65,54 @@ The proposed framework separates a model's estimated correctness from its author
 
 The present prototype is an early-stage experiment. Larger datasets, repeatability studies and future human-participant evaluation are proposed research stages; human studies require appropriate independent ethics review and consent.
 
----
 
-## 02 · Selected public projects
+</details>
 
-<table>
-<tr>
-<td width="62%" valign="top">
+<details>
+<summary><strong>Three SSRN working papers</strong></summary>
 
-### Bibliographic Verification Lab
 
-**Early-stage research prototype · Python**
+- **[Defensive Hybrid Intelligence: An Integrative Theory of Intelligence Production Under Adversarial Information Conditions](https://doi.org/10.2139/ssrn.7089919)** — investigates how independent evidence, information integrity and responsible human–AI collaboration can support more reliable analysis. DOI: 10.2139/ssrn.7089919. *SSRN working paper, 2026.*
+- **[Defending the Well: Cognitive Defence as a Structural Layer of Intelligence Production](https://doi.org/10.2139/ssrn.7200358)** — examines why protecting the integrity of information sources belongs throughout the analytical process, rather than only at its end. DOI: 10.2139/ssrn.7200358. *SSRN working paper, 2026.*
+- **[The Organizational Intelligence Framework for High-Uncertainty Event Management](https://ssrn.com/abstract=7210139)** — a conceptual study of organisational intelligence and decision-making under uncertainty. *SSRN working paper, 2026.*
 
-An interactive laboratory for evaluating multiple language models against fictional library catalogue metadata. It explores exact-label classification, joint error, independent references and review thresholds. Public examples do not contain real participant data.
+Working papers are identified as such; their availability is not a claim of journal peer review.
 
-[**Open the source repository →**](https://github.com/cagdasinalaof/bibliographic-verification-lab)
+</details>
 
-[**Try the live Hugging Face lab ↗**](https://huggingface.co/spaces/cagdasinal/bibliographic-verification-demo)
+## Experience & technical practice
+<details>
+<summary><strong>Professional background — career timeline and domains</strong></summary>
 
-</td>
-<td width="38%" valign="top">
 
-### Depth of Field
+My career spans approximately 27 years in software development, starting with Pascal, Visual Basic and Delphi and progressing to full-stack, embedded, Python and AI-enabled systems. Experience durations are approximate, based on my professional history.
 
-**Software project · TypeScript**
+- **Cybersecurity, security protocols and hosting:** 20+ years; defensive security, OSINT and risk management.
+- **Fibre-optic networks and telecommunications:** approximately 20 years, including work with Invitel and early infrastructure contributions in Türkiye.
+- **AI and applied data science:** 10+ years; model evaluation, statistics, machine learning, Python, SQL, analytics and visualisation.
+- **Defence industry and unmanned aviation:** approximately 15 years in defence and 10+ years in unmanned aviation, including UAV/UCAV-sector projects. My public software and research here are civilian.
+- **Simulation, robotics and immersive technology:** simulation design/development 15+ years; robotics programming and development; metaverse/virtual environments 5–6+ years.
+- **International business and project consultancy:** approximately 15–20 years; trade, import/export, supply chains, maritime/logistics and maritime law as professional domains.
+- **Digital systems and product strategy:** blockchain, financial transaction security and fraud-risk awareness, automation, AI/LLM SEO, GEO, AEO, project and product management; health-sector and software project support (2016–2022), agriculture, smart infrastructure, event management, visual communication, real estate valuation and media.
 
-A photographic depth-of-field project covering definitions, calculations and supporting notes.
+My approach combines engineering, technology, management and strategic thinking. Besides Dynamic Decision Authority, my conceptual publications explore Defensive Hybrid Intelligence, information integrity and strategic foresight.
+</details>
 
-[**Explore the repository →**](https://github.com/cagdasinalaof/depth-of-field)
+<details>
+<summary><strong>Technical approach and expertise</strong></summary>
 
-</td>
-</tr>
-</table>
 
-<table>
-<tr>
-<td width="38%" valign="middle" align="center">
-<a href="https://github.com/cagdasinalaof/defensive-source-audit"><img src="defensive-source-audit-banner.svg" width="320" alt="Defensive Source Audit: local source review, redacted evidence and repeatable tests" /></a>
-</td>
-<td valign="middle">
+- **Programming:** Python, TypeScript, SQL, full-stack and embedded systems; Pascal, Visual Basic and Delphi foundations.
+- **Research engineering:** reproducible test cases, explicit reference labels, model evaluation, output validation, error analysis, structured data and version control.
+- **Data science and infrastructure:** statistical analysis, machine learning, data engineering, visualisation, fibre-optic telecommunications, hosting and defensive cybersecurity.
+- **Digital systems and strategy:** robotics, simulation, immersive environments, blockchain, financial security, fraud prevention, project/product management and international trade.
 
-### Defensive Source Audit
+I distinguish **observed evidence**, **working prototypes** and **proposed research**. Model confidence is not independent evidence; a successful demonstration is not a validated benchmark.
+</details>
 
-**Early-stage defensive security utility | Python 3.11+ (POSIX)**
+<details>
+<summary><strong>Cross-sector software — ChronoLife, Eventica® and Ekinseyir</strong></summary>
 
-An offline, standard-library-only utility for bounded, redacted local source-indicator, Python AST and manifest checks, with report comparison and deterministic evidence packaging. It complements established security tools; it is neither a penetration-testing tool nor a certification of security.
-
-[**Source repository**](https://github.com/cagdasinalaof/defensive-source-audit) · [**v0.4.1 release**](https://github.com/cagdasinalaof/defensive-source-audit/releases/tag/v0.4.1)
-
-90 regression tests passed on Linux (Python 3.11, 3.12, 3.13) and [**macOS 15 ARM64 (Python 3.13)**](https://github.com/cagdasinalaof/defensive-source-audit/actions/runs/52110571006/job/161140002756). [**Four successful CI jobs**](https://github.com/cagdasinalaof/defensive-source-audit/actions/runs/52110571006). Intel macOS and Windows remain untested.
-
-</td>
-</tr>
-</table>
-
-## 03 · Professional background
-
-My work connects software engineering, cybersecurity, communications infrastructure, artificial intelligence, operational management and international business. I began programming in my early teens with Pascal, followed by Visual Basic and Delphi, progressing to modern full-stack systems, Python, embedded applications and AI-enabled software. That represents approximately 27 years of software development experience, including more than 20 years working with cybersecurity, security protocols and hosting infrastructure.
-
-Approximately 20 years of my career have involved fibre-optic networks, telecommunications and infrastructure development, including work with Invitel and contributions to early fibre-optic infrastructure in Türkiye. I have led multidisciplinary projects and advised on technology integration, digital transformation and international business development across Asia, Africa, Latin America, North America and Europe. My experience also spans defence industry, unmanned aviation, maritime, logistics and maritime law, health technology, smart cities, event management, visual communication and real estate. Between 2016 and 2022, I supported projects in the health sector, including health software development.
-
-| Area | Experience and focus |
-| --- | --- |
-| Software engineering and full-stack development | Approximately 27 years; Pascal, Visual Basic and Delphi foundations to modern web, embedded and AI-enabled systems |
-| Cybersecurity, security protocols and hosting | 20+ years; defensive security, secure digital infrastructure, OSINT and risk management |
-| Artificial intelligence and applied data science | 10+ years; AI evaluation, machine learning, statistical analysis, Python, SQL, data visualisation, independent verification |
-| Fibre-optic networks and telecommunications | Approximately 20 years; infrastructure development, network integration and digital transformation, including work with Invitel in Türkiye |
-| Defence industry and unmanned aviation | Approximately 15 years in the defence industry; 10+ years in unmanned aviation, including UAV and UCAV-sector projects |
-| Simulation development | 15+ years; simulation design, interactive systems and software development |
-| Robotics and immersive technology | Robotics programming and development; 5–6+ years of experience specifically in metaverse and virtual environment development |
-| International business and project consultancy | Approximately 15–20 years; international trade, import/export, supply chains, maritime, logistics and maritime law as professional domains, strategic project management |
-| Financial technologies and digital transformation | Blockchain, financial transaction security, fraud-risk awareness, automation, AI SEO, LLM SEO, GEO, AEO and analytics |
-| Cross-sector product and project management | Health-sector project support and health software (2016-2022), agriculture, smart infrastructure, event solutions, real estate management and valuation, media and digital distribution |
-
-Experience durations are approximate and reflect my career history. The software and research projects presented here are independent and civilian.
-
-My focus is complex problems for which established approaches are insufficient: I develop analytical frameworks by combining engineering, technology, management and strategic thinking. Alongside the Dynamic Decision Authority research programme, my published conceptual work includes Defensive Hybrid Intelligence (DHI), information integrity and strategic foresight. My approach is practical: theory matters when it can be translated into testable, responsible work.
-
-### Cross-sector software projects
 
 <table>
 <tr>
@@ -159,30 +153,12 @@ Agricultural procurement and supply-chain platform prototype, exploring contract
 </tr>
 </table>
 
+</details>
 
-## 04 · Technical approach & areas of practice
+## Books & publishing
+<details>
+<summary><strong>Intelligence Theory 2026 — Turkish, English and Spanish editions</strong></summary>
 
-| Research engineering | Software development |
-| --- | --- |
-| Reproducible test cases and explicit reference labels | Python and TypeScript |
-| Model evaluation, output validation and error analysis | Interactive research interfaces and prototypes |
-| Documented assumptions and transparent limitations | Structured data, experimental workflows and version control |
-| Applied data science, statistics and model evaluation | SQL, data engineering, analytics and data visualisation |
-| Machine learning and independent evidence review | Defensive cybersecurity, secure applications and financial fraud risk |
-
-I distinguish **observed evidence**, **working prototypes** and **proposed research**. A successful demonstration is not a validated benchmark, and a model's confidence is not a substitute for independent evidence.
-
-### Technical expertise
-
-| Domain | Tools and areas of expertise |
-| --- | --- |
-| Programming and software | Pascal, Visual Basic, Delphi, Python, TypeScript, SQL; full-stack systems and embedded applications |
-| Data and AI | Applied statistics, machine learning, data engineering, analytics, visualisation, AI model evaluation and reproducible experimentation |
-| Infrastructure and security | Fibre-optic telecommunications, hosting, defensive cybersecurity, security protocols, OSINT, risk management |
-| Digital systems and innovation | Robotics, simulation, immersive environments, metaverse, blockchain, financial security and fraud prevention |
-| Product and strategy | Project and product management, international trade, maritime and logistics, maritime law, supply chains, strategic foresight, health and event software |
-
-## 05 · Books
 
 <table>
 <tr>
@@ -214,15 +190,11 @@ I distinguish **observed evidence**, **working prototypes** and **proposed resea
 
 The series explores intelligence theory, evidence validation, uncertainty, AI-assisted analysis and responsible decision-making from an interdisciplinary perspective. The three editions are available through the linked retailers. [Official book website](https://istihbaratteorisi.com.tr/) · [Google Play Books author catalogue](https://play.google.com/store/info/name/%C3%87a%C4%9Fda%C5%9F_%C4%B0NAL?id=11zh1z4bjs)
 
-## 06 · Publications and working papers
+</details>
 
-- **[Defensive Hybrid Intelligence: An Integrative Theory of Intelligence Production Under Adversarial Information Conditions](https://doi.org/10.2139/ssrn.7089919)** — investigates how independent evidence, information integrity and responsible human–AI collaboration can support more reliable analysis. DOI: 10.2139/ssrn.7089919. *SSRN working paper, 2026.*
-- **[Defending the Well: Cognitive Defence as a Structural Layer of Intelligence Production](https://doi.org/10.2139/ssrn.7200358)** — examines why protecting the integrity of information sources belongs throughout the analytical process, rather than only at its end. DOI: 10.2139/ssrn.7200358. *SSRN working paper, 2026.*
-- **[The Organizational Intelligence Framework for High-Uncertainty Event Management](https://ssrn.com/abstract=7210139)** — a conceptual study of organisational intelligence and decision-making under uncertainty. *SSRN working paper, 2026.*
+<details>
+<summary><strong>Articles, publishing platforms and podcasts</strong></summary>
 
-Working papers are identified as such; their availability is not a claim of journal peer review.
-
-## 07 · Publishing & digital platforms
 
 | Platform | Focus |
 | --- | --- |
@@ -259,15 +231,11 @@ Agricultural technology, product traceability, contract farming and the future o
 </tr>
 </table>
 
-## 08 · Connect
+</details>
 
-I welcome constructive technical feedback, reproducibility reviews and research collaboration. For project-specific feedback, please use the relevant repository's discussion or issue channel where enabled.
+## Connect
+I welcome constructive technical feedback, reproducibility reviews and research collaboration. Project-specific feedback belongs in the relevant repository's issue or discussion channel where enabled.
 
-- [ORCID research profile](https://orcid.org/0009-0006-2721-8749)
-- [Personal website](https://www.cagdasinal.com.tr/)
-- [Instagram](https://www.instagram.com/cagdasinal/)
+[ORCID](https://orcid.org/0009-0006-2721-8749) · [Personal website](https://www.cagdasinal.com.tr/) · [Instagram](https://www.instagram.com/cagdasinal/)
 
-<div align="center">
-  <sub>Open questions. Independent evidence. Reproducible work.</sub>
-</div>
-
+<div align="center"><sub>Open questions. Independent evidence. Reproducible work.</sub></div>
