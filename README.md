@@ -87,9 +87,9 @@ A photographic depth-of-field project covering definitions, calculations and sup
 
 An offline, standard-library-only utility for bounded, redacted local source-indicator, Python AST and manifest checks, with report comparison and deterministic evidence packaging. It complements established security tools; it is neither a penetration-testing tool nor a certification of security.
 
-[**Source repository**](https://github.com/cagdasinalaof/defensive-source-audit) · [**v0.4.0 release**](https://github.com/cagdasinalaof/defensive-source-audit/releases/tag/v0.4.0)
+[**Source repository**](https://github.com/cagdasinalaof/defensive-source-audit) · [**v0.4.1 release**](https://github.com/cagdasinalaof/defensive-source-audit/releases/tag/v0.4.1)
 
-82 regression tests passed on Linux (Python 3.11, 3.12, 3.13) and [**macOS 15 ARM64 (Python 3.13)**](https://github.com/cagdasinalaof/defensive-source-audit/actions/runs/52106992563/job/161120963328). [**Four successful CI jobs**](https://github.com/cagdasinalaof/defensive-source-audit/actions/runs/52106992563). Intel macOS and Windows remain untested.
+90 regression tests passed on Linux (Python 3.11, 3.12, 3.13) and [**macOS 15 ARM64 (Python 3.13)**](https://github.com/cagdasinalaof/defensive-source-audit/actions/runs/52110571006/job/161140002756). [**Four successful CI jobs**](https://github.com/cagdasinalaof/defensive-source-audit/actions/runs/52110571006). Intel macOS and Windows remain untested.
 
 </td>
 </tr>
