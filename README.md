@@ -156,6 +156,11 @@ Agricultural procurement and supply-chain platform prototype, exploring contract
 </details>
 
 ## Books & publishing
+
+[![Book edition gallery — actual browser captures of three editions](profile-book-coverflow-demo.gif)](https://cagdasinalaof.github.io/#books)
+
+[Explore the interactive book gallery →](https://cagdasinalaof.github.io/#books)
+
 <details>
 <summary><strong>Intelligence Theory 2026 — Turkish, English and Spanish editions</strong></summary>
 
