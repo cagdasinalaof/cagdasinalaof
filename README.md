@@ -203,6 +203,7 @@ The series explores intelligence theory, evidence validation, uncertainty, AI-as
 | [LinkedIn publications](https://www.linkedin.com/posts/%C3%A7a%C4%9Fda%C5%9F-inal-379744106_defensive-hybrid-intelligence-an-integrative-activity-7492455575830781952--Aov) | Research and professional commentary |
 | [1000Kitap](https://1000kitap.com/cagdasinal) | Reading, writing and evidence literacy |
 | [Bookinclub](https://bookinclub.com/cagdasinal) | Books and reading community |
+| [Letturia](https://letturia.com/en/) | Reading community and author discovery · Milan, Italy |
 | [BİLGİİZİ](https://www.bilgiizi.com.tr/) | AI visibility, digital identity, structured data, SEO, GEO and AEO |
 
 <table>
