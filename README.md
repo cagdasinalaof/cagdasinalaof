@@ -197,6 +197,23 @@ The series explores intelligence theory, evidence validation, uncertainty, AI-as
 
 </details>
 
+### New Turkish editions on Google Play
+
+Three Turkish-language e-books by Çağdaş İNAL — Eventica Yayınları. Verified Google Play web listings; availability and pricing may vary by market and device.
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="https://play.google.com/store/books/details?id=OjFMEgAAQBAJ"><img src="assets/books/uygulamali-yapay-zeka-tr.jpg" width="160" alt="Uygulamalı Yapay Zekâ front cover" /></a></td>
+<td align="center" valign="top" width="33%"><a href="https://play.google.com/store/books/details?id=FDJMEgAAQBAJ"><img src="assets/books/teknik-seo-aeo-geo-tr.jpg" width="160" alt="Teknik SEO, AEO ve GEO front cover" /></a></td>
+<td align="center" valign="top" width="33%"><a href="https://play.google.com/store/books/details?id=RjJMEgAAQBAJ"><img src="assets/books/herkes-ihracatci-olabilir-tr.jpg" width="160" alt="Herkes İhracatçı Olabilir front cover" /></a></td>
+</tr>
+<tr><td align="center" valign="top"><strong>Uygulamalı Yapay Zekâ</strong></td><td align="center" valign="top"><strong>Teknik SEO, AEO ve GEO</strong></td><td align="center" valign="top"><strong>Herkes İhracatçı Olabilir</strong></td></tr>
+<tr><td align="center" valign="top">420 pages · eISBN 9798169502992</td><td align="center" valign="top">509 pages · eISBN 9798169502985</td><td align="center" valign="top">514 pages · eISBN 9798169503012</td></tr>
+<tr><td align="center" valign="top">Türkçe: Google Play<br/>English · Español · 한국어: hazırlanacak</td><td align="center" valign="top">Türkçe: Google Play<br/>English · Español · 한국어: hazırlanacak</td><td align="center" valign="top">Türkçe: Google Play<br/>English · Español · 한국어: hazırlanacak</td></tr>
+</table>
+
+[Uygulamalı Yapay Zekâ — Google Play](https://play.google.com/store/books/details?id=OjFMEgAAQBAJ) · [Teknik SEO, AEO ve GEO — Google Play](https://play.google.com/store/books/details?id=FDJMEgAAQBAJ) · [Herkes İhracatçı Olabilir — Google Play](https://play.google.com/store/books/details?id=RjJMEgAAQBAJ)
+
 <details>
 <summary><strong>Articles, publishing platforms and podcasts</strong></summary>
 
